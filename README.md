@@ -1,6 +1,6 @@
 # にこにこ まなびランド 制作ツール — 公開ページ
 
-YouTube チャンネル「にこにこ まなびランド」の制作ツール（Niko Niko Manabi Land Studio）の公開ページです。
+YouTube チャンネル「ガオとイロハ」の制作ツール（Niko Niko Manabi Land Studio）の公開ページです。
 
 - トップ: https://isamutakiguchi.github.io/manabiland-site/
 - プライバシーポリシー: https://isamutakiguchi.github.io/manabiland-site/privacy.html
