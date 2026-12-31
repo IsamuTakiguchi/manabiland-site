@@ -23,15 +23,15 @@
 <li>upload videos as private, and set their titles, descriptions, tags, thumbnails and “made for kids” and altered-or-synthetic-content declarations;</li>
 <li>schedule a video's publication, publish it, or return it to private, automatically or at the Operator's instruction;</li>
 <li>create the channel's playlists and add the channel's videos to them;</li>
-<li>read the channel name and the public statistics (such as view counts) of the channel's own videos.</li>
+<li>read the channel name and the publish dates and public statistics (such as view and like counts) of the channel's own videos.</li>
 </ul>
 <p>The Tool does not access any other user's account, and it does not collect information about viewers. The channel's videos are designated as made for kids, so comments are disabled and the Tool never collects personal information from children.</p>
 
 <h2>4. How the information is used, stored and shared</h2>
 <ul>
-<li><strong>Storage.</strong> Video IDs, titles, publish schedules and view counts of the Operator's own videos are stored in the Operator's private source-code repository. The OAuth client secret and refresh token are stored as encrypted secrets in the Operator's private GitHub repository and are never published.</li>
+<li><strong>Storage.</strong> Video IDs, titles, publish dates and schedules, view counts and like counts of the Operator's own videos are stored in the Operator's private source-code repository. The OAuth client secret and refresh token are stored as encrypted secrets in the Operator's private GitHub repository and are never published.</li>
 <li><strong>Freshness.</strong> Statistics are refreshed each time the Tool runs, and any statistic that has not been refreshed within 30 days is deleted.</li>
-<li><strong>Sharing.</strong> To plan future episodes, the titles and view counts of the Operator's own videos are sent to Anthropic's Claude API, which processes them on the Operator's behalf. No YouTube API data is sold or shared with anyone else. The Tool also uses the OpenAI API and Google's Gemini API to create illustrations, voices and animation; they do not receive YouTube API data.</li>
+<li><strong>Sharing.</strong> To plan future episodes, the titles, publish dates, view counts and like counts of the Operator's own videos are sent to Anthropic's Claude API, which processes them on the Operator's behalf. No YouTube API data is sold or shared with anyone else. The Tool also uses the OpenAI API and Google's Gemini API to create illustrations, voices and animation; they do not receive YouTube API data.</li>
 <li><strong>No cookies.</strong> This website and the Tool do not use cookies or similar tracking technologies, and they do not show advertising.</li>
 </ul>
 
@@ -57,15 +57,15 @@
 <li>動画を非公開でアップロードし、タイトル・説明・タグ・サムネイル・「子ども向け」と「改変・合成コンテンツ」の申告を設定する</li>
 <li>自動または運営者の指示により、動画の公開を予約する、公開する、または非公開に戻す</li>
 <li>チャンネルの再生リストを作成し、チャンネルの動画を追加する</li>
-<li>チャンネル名と、チャンネル自身の動画の公開統計（再生回数など）を読み取る</li>
+<li>チャンネル名と、チャンネル自身の動画の公開日と公開統計（再生回数・高評価数など）を読み取る</li>
 </ul>
 <p>他の利用者のアカウントにはアクセスせず、視聴者の情報も収集しません。動画は「子ども向け」として申告しており、コメントは無効になるため、本ツールが子どもの個人情報を収集することはありません。</p>
 
 <h2>4. 情報の利用・保存・共有</h2>
 <ul>
-<li><strong>保存：</strong>運営者自身の動画の動画ID・タイトル・公開予定・再生回数を、運営者の非公開リポジトリに保存します。OAuth のクライアントシークレットとリフレッシュトークンは、運営者の非公開 GitHub リポジトリに暗号化して保存し、公開しません。</li>
+<li><strong>保存：</strong>運営者自身の動画の動画ID・タイトル・公開日と公開予定・再生回数・高評価数を、運営者の非公開リポジトリに保存します。OAuth のクライアントシークレットとリフレッシュトークンは、運営者の非公開 GitHub リポジトリに暗号化して保存し、公開しません。</li>
 <li><strong>更新：</strong>統計は本ツールの実行のたびに更新し、30日以内に更新されなかった統計は削除します。</li>
-<li><strong>共有：</strong>今後の企画のため、運営者自身の動画のタイトルと再生回数を Anthropic 社の Claude API に送り、運営者のために処理させます。それ以外に YouTube API のデータを販売・共有することはありません。挿絵・音声・動きの作成には OpenAI API と Google の Gemini API を使いますが、これらに YouTube API のデータは送りません。</li>
+<li><strong>共有：</strong>今後の企画のため、運営者自身の動画のタイトル・公開日・再生回数・高評価数を Anthropic 社の Claude API に送り、運営者のために処理させます。それ以外に YouTube API のデータを販売・共有することはありません。挿絵・音声・動きの作成には OpenAI API と Google の Gemini API を使いますが、これらに YouTube API のデータは送りません。</li>
 <li><strong>Cookie：</strong>このWebサイトと本ツールは Cookie などの追跡技術を使用せず、広告も表示しません。</li>
 </ul>
 
